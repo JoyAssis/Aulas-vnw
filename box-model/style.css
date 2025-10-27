@@ -1,0 +1,122 @@
+@charset "UTF-8";
+/* =========================================
+ * AULA 1: SASS (Variáveis e Nesting)
+ * ========================================= */
+/* =========================================
+ * AULA 2: MEDIDAS (Base e Unidades Relativas)
+ * ========================================= */
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* * AULA 3 (Box Model): Usamos 'box-sizing' para 
+ * fazer o 'padding' não afetar a largura total.
+ */
+* {
+  box-sizing: border-box;
+}
+
+/* =========================================
+ * ESTILOS DO BLOG (Aulas 1, 2 e 3)
+ * ========================================= */
+.site-header {
+  background-color: #8a4baf;
+  color: #ffffff;
+  padding: 1rem;
+  /* AULA 1 (Nesting) */
+}
+.site-header .site-title {
+  margin: 0;
+  text-align: center;
+}
+.site-header .site-nav {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+.site-header .site-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-header .site-nav li {
+  /* AULA 3 (Box Model): Usamos 'inline-block' 
+  para fazer os links do menu ficarem lado a lado! */
+  display: inline-block;
+  margin: 0 0.5rem;
+}
+.site-header .site-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.25rem;
+}
+
+.main-content {
+  width: 90%;
+  max-width: 1000px;
+  /* AULA 3 (Box Model): O truque 'margin: auto' 
+   para centralizar o container principal na horizontal. */
+  margin: 2rem auto;
+}
+
+.post-card {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  /* AULA 3 (Box Model): Sombra! */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /* AULA 3 (Box Model): Espaçamento interno */
+  padding: 1rem;
+  /*
+  * !! O "PROBLEMA" QUE O FLEXBOX VAI RESOLVER !!
+  * * A tag <article> é 'display: block' por padrão.
+  * Isso significa que cada post ocupa 100% da largura
+  * e empurra o próximo para baixo.
+  *
+  * Resultado: Nosso blog é apenas UMA COLUNA LONGA.
+  * Não conseguimos fazer 3 colunas lado a lado
+  * apenas com o Box Model básico.
+  *
+  * A 'margin-bottom' serve apenas para dar espaço 
+  * entre os posts empilhados.
+  */
+  margin-bottom: 1.5rem;
+}
+.post-card img {
+  width: 100%;
+  border-radius: 0.25rem;
+}
+.post-card h2 {
+  color: #8a4baf;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.post-card p {
+  margin-top: 0;
+  line-height: 1.5;
+}
+.post-card .read-more {
+  /* AULA 3 (Box Model): 'inline-block' para o botão */
+  display: inline-block;
+  background-color: #8a4baf;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  margin-top: 1rem;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+  color: #777;
+  border-top: 1px solid #ddd;
+}/*# sourceMappingURL=style.css.map */
